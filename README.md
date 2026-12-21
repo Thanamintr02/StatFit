@@ -1,8 +1,6 @@
 # StatFit
 แอปพลิเคชันติดตามสุขภาพและคำนวณพลังงานบน Android ที่รวม BMI, BMR, TDEE, ระบบสแกนแคลอรีอาหารจากภาพ และตารางออกกำลังกายไว้ในแอปเดียว (พร้อมวางโครงสร้างต่อยอดสู่ตลาดเทรนเนอร์ตามพื้นที่ในอนาคต)
 
-![หน้าหลัก StatFit](screenshot.png)
-
 <img width="444" height="790" alt="Screenshot" src="https://github.com/user-attachments/assets/d4a1cd4a-a322-4bf6-8b54-00d0298de1b0" />
 
 ## เทคโนโลยี
